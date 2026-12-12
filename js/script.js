@@ -20,7 +20,7 @@ const arrowRight = document.querySelector('.portfolio-box .navigation .arrow-rig
 const arrowLeft = document.querySelector('.portfolio-box .navigation .arrow-left');
 
 let index = 0;
-const maxIndex = 3;
+const maxIndex = 4;
 
 const updateNavigation = () => {
     arrowLeft.classList.toggle('disabled', index === 0);
